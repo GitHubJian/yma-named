@@ -1,0 +1,10 @@
+{
+    "name": "yma-named",
+    "version": "1.0.0",
+    "description": "变量命名方法",
+    "main": "./src/index.js",
+    "scripts": {},
+    "keywords": [],
+    "author": "",
+    "license": "ISC"
+}
